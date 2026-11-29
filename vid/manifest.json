@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.4470744132995605,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
-  "page": "7324ca11a87f48473120f7b858a6bb2057c887f024fe11f0ce80a846512c04e2",
-  "recorded_on": "2026-11-28"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -349,6 +335,62 @@
   "page": "71463886f6948a6f7de6f9e79353d427a5fde3af3b3fda74549b5696d83696b3",
   "recorded_on": "2026-11-10"
  },
+ "world_radio": {
+  "file": "vid/world_radio.webm",
+  "start": 1.908151388168335,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "06749453dec70b93a36ab63662c003c048731ba073af7038cf9e6ef3073cbfec",
+  "recorded_on": "2026-11-29"
+ },
+ "kart_roku": {
+  "file": "vid/kart_roku.webm",
+  "start": 2.444009304046631,
+  "dur": 9,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "13fc602e3bb2302f0df964d1c08ca75f66790a3a10428f13b68d05e669bc62eb",
+  "page": "c102976706385c7be0f4de7c4cd8e0ffabad8ce547f16b5a13ba247fc24c5818",
+  "recorded_on": "2026-11-29"
+ },
+ "data_cleaner": {
+  "file": "vid/data_cleaner.webm",
+  "start": 1.6485950946807861,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "bc8b70c087df4d52d293576e761340312ac45ba8a4e09855057ae712ebbd87fd",
+  "recorded_on": "2026-11-29"
+ },
+ "spanish_vocab": {
+  "file": "vid/spanish_vocab.webm",
+  "start": 1.574514627456665,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
+  "recorded_on": "2026-11-29"
+ },
  "garden_party": {
   "file": "vid/garden_party.webm",
   "start": 1.8819773197174072,
@@ -475,60 +517,18 @@
   "page": "1e823310e237da15594b9ddc8d7772d814899b6b471597b515d3d3b9d2193b50",
   "recorded_on": "2026-11-28"
  },
- "world_radio": {
-  "file": "vid/world_radio.webm",
-  "start": 1.908151388168335,
-  "dur": 6.0,
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.430619239807129,
+  "dur": 7.0,
   "crop": [
-   0,
+   0.0,
    60.0,
    390,
    520.0
   ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "06749453dec70b93a36ab63662c003c048731ba073af7038cf9e6ef3073cbfec",
-  "recorded_on": "2026-11-29"
- },
- "kart_roku": {
-  "file": "vid/kart_roku.webm",
-  "start": 2.444009304046631,
-  "dur": 9,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "13fc602e3bb2302f0df964d1c08ca75f66790a3a10428f13b68d05e669bc62eb",
-  "page": "c102976706385c7be0f4de7c4cd8e0ffabad8ce547f16b5a13ba247fc24c5818",
-  "recorded_on": "2026-11-29"
- },
- "data_cleaner": {
-  "file": "vid/data_cleaner.webm",
-  "start": 1.6485950946807861,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "bc8b70c087df4d52d293576e761340312ac45ba8a4e09855057ae712ebbd87fd",
-  "recorded_on": "2026-11-29"
- },
- "spanish_vocab": {
-  "file": "vid/spanish_vocab.webm",
-  "start": 1.574514627456665,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
+  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
+  "page": "65a374efe69ad516f7a699603feeb4e4e27946be0887c01321f8ef9ec15aa7c1",
   "recorded_on": "2026-11-29"
  }
 }
