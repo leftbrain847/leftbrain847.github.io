@@ -517,23 +517,9 @@
   "page": "1e823310e237da15594b9ddc8d7772d814899b6b471597b515d3d3b9d2193b50",
   "recorded_on": "2026-11-28"
  },
- "spatial_puzzles": {
-  "file": "vid/spatial_puzzles.webm",
-  "start": 6.889514207839966,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "0a72650bbba592b65fa8bf3d00e6e95801974fb70082bdf172e990efbb9c5762",
-  "recorded_on": "2026-11-30"
- },
  "flow_er": {
   "file": "vid/flow_er.webm",
-  "start": 3.9461915493011475,
+  "start": 2.7389471530914307,
   "dur": 6.0,
   "crop": [
    0,
@@ -542,7 +528,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "9fec279cb406ea45972f3100ea49e101c1bf24c1faea4d6141083f29402ccc06",
+  "page": "1b52fba920ec1e956a0bff82614a69c026e479a8b77165e84f4878032b9cd7cd",
   "recorded_on": "2026-11-30"
  }
 }
