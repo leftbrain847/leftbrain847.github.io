@@ -41,6 +41,20 @@
   "page": "02460f98d2d1e1a6e5dca683e48074537a8dd65df1a6ed57f7fe445bae499eb1",
   "recorded_on": "2026-11-09"
  },
+ "mastery_field_guide": {
+  "file": "vid/mastery_field_guide.webm",
+  "start": 2.557588815689087,
+  "dur": 8.0,
+  "crop": [
+   16.0,
+   34.22395833333334,
+   358,
+   477.3333333333333
+  ],
+  "script": "1eba8f5ad839452d911b544f99accedb9d006fea80a6d1496df7effc3ec49163",
+  "page": "a6ac87410a929e2022ac66c27f501b61c9331c14be1012c4394eb2e60213087a",
+  "recorded_on": "2026-12-01"
+ },
  "november_sprint": {
   "file": "vid/november_sprint.webm",
   "start": 1.140381097793579,
@@ -153,20 +167,6 @@
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
  },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 2.2811968326568604,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "5cd39c8474ec6f1a70e5a5b0924690333658736aeb8d694a24e14fec61c62631",
-  "recorded_on": "2026-11-17"
- },
  "recipe_book": {
   "file": "vid/recipe_book.webm",
   "start": 1.6634278297424316,
@@ -236,6 +236,20 @@
   "script": "c2f81fbe8f79559d95ad62d3088ded934a665f303f4e9a2802f01c6f2a9d7fc2",
   "page": "2d33d11a1c472a305136547aecd327a6a585219e8e59754b8c70b0ca3b473b95",
   "recorded_on": "2026-11-09"
+ },
+ "spatial_puzzles": {
+  "file": "vid/spatial_puzzles.webm",
+  "start": 6.130136251449585,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "0a72650bbba592b65fa8bf3d00e6e95801974fb70082bdf172e990efbb9c5762",
+  "recorded_on": "2026-12-01"
  },
  "sound_jam_band": {
   "file": "vid/sound_jam_band.webm",
@@ -475,37 +489,9 @@
   "page": "1e823310e237da15594b9ddc8d7772d814899b6b471597b515d3d3b9d2193b50",
   "recorded_on": "2026-11-28"
  },
- "flow_er": {
-  "file": "vid/flow_er.webm",
-  "start": 2.7389471530914307,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "1b52fba920ec1e956a0bff82614a69c026e479a8b77165e84f4878032b9cd7cd",
-  "recorded_on": "2026-11-30"
- },
- "mastery_field_guide": {
-  "file": "vid/mastery_field_guide.webm",
-  "start": 2.557588815689087,
-  "dur": 8.0,
-  "crop": [
-   16.0,
-   34.22395833333334,
-   358,
-   477.3333333333333
-  ],
-  "script": "1eba8f5ad839452d911b544f99accedb9d006fea80a6d1496df7effc3ec49163",
-  "page": "a6ac87410a929e2022ac66c27f501b61c9331c14be1012c4394eb2e60213087a",
-  "recorded_on": "2026-12-01"
- },
  "nfl_roster_grader": {
   "file": "vid/nfl_roster_grader.webm",
-  "start": 1.8932018280029297,
+  "start": 1.744112253189087,
   "dur": 7.0,
   "crop": [
    0.0,
@@ -514,12 +500,12 @@
    520.0
   ],
   "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
-  "page": "51ad0491993860e57a0d909319308c286db2b2baaa39fc2c5e3529d236242ac3",
-  "recorded_on": "2026-12-01"
+  "page": "e92e422079872b949cde086761b1d421d61e8ff19d985239de542fa11f1ece93",
+  "recorded_on": "2026-12-02"
  },
- "spatial_puzzles": {
-  "file": "vid/spatial_puzzles.webm",
-  "start": 6.130136251449585,
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 2.0431902408599854,
   "dur": 6.0,
   "crop": [
    0,
@@ -528,12 +514,12 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "0a72650bbba592b65fa8bf3d00e6e95801974fb70082bdf172e990efbb9c5762",
-  "recorded_on": "2026-12-01"
+  "page": "a4600c4d4983bf1199bf93eee012b7bc88e06be4adb3cc5ccf9025d2858e1531",
+  "recorded_on": "2026-12-02"
  },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.4596552848815918,
+ "flow_er": {
+  "file": "vid/flow_er.webm",
+  "start": 4.853522300720215,
   "dur": 6.0,
   "crop": [
    0,
@@ -542,21 +528,35 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "6b4f4ca713b671183cc89ea44aed8429e8485889b127788732a36623b352e5ab",
-  "recorded_on": "2026-12-01"
+  "page": "384161919f7061858061a01675d097c90f95f7e146d033f1edd365d45cc58d16",
+  "recorded_on": "2026-12-02"
  },
- "world_builder": {
-  "file": "vid/world_builder.webm",
-  "start": 1.472701072692871,
-  "dur": 7.0,
+ "build_selector": {
+  "file": "vid/build_selector.webm",
+  "start": 1.643148422241211,
+  "dur": 6.0,
   "crop": [
-   0.0,
+   0,
    60.0,
    390,
    520.0
   ],
-  "script": "3b67a3694bc67f169a873a9e5a51b8b7debfc51cb6245b63aa81a812a8087440",
-  "page": "de5488e07c03572c76444d6682f57aa66f159586c12cd4c9a0fab1017f02b997",
-  "recorded_on": "2026-12-01"
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "8515183a4e334563d7abad56e675427c78c46e20963299772ac78a8f6a5c5e9c",
+  "recorded_on": "2026-12-02"
+ },
+ "roll_five": {
+  "file": "vid/roll_five.webm",
+  "start": 1.4924702644348145,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "38b2cd7c33df226d00263fb321ce63bbfe7b1df96ecfa40f47a318bc8dba0ea8",
+  "recorded_on": "2026-12-02"
  }
 }
