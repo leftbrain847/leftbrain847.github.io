@@ -265,20 +265,6 @@
   "page": "2d33d11a1c472a305136547aecd327a6a585219e8e59754b8c70b0ca3b473b95",
   "recorded_on": "2026-11-09"
  },
- "spatial_puzzles": {
-  "file": "vid/spatial_puzzles.webm",
-  "start": 6.130136251449585,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "0a72650bbba592b65fa8bf3d00e6e95801974fb70082bdf172e990efbb9c5762",
-  "recorded_on": "2026-12-01"
- },
  "sound_jam_band": {
   "file": "vid/sound_jam_band.webm",
   "start": 2.307236433029175,
@@ -517,20 +503,6 @@
   "page": "1e823310e237da15594b9ddc8d7772d814899b6b471597b515d3d3b9d2193b50",
   "recorded_on": "2026-11-28"
  },
- "flow_er": {
-  "file": "vid/flow_er.webm",
-  "start": 4.853522300720215,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "384161919f7061858061a01675d097c90f95f7e146d033f1edd365d45cc58d16",
-  "recorded_on": "2026-12-02"
- },
  "build_selector": {
   "file": "vid/build_selector.webm",
   "start": 1.643148422241211,
@@ -557,6 +529,20 @@
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "38b2cd7c33df226d00263fb321ce63bbfe7b1df96ecfa40f47a318bc8dba0ea8",
+  "recorded_on": "2026-12-02"
+ },
+ "flow_er": {
+  "file": "vid/flow_er.webm",
+  "start": 3.1518893241882324,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "1b52fba920ec1e956a0bff82614a69c026e479a8b77165e84f4878032b9cd7cd",
   "recorded_on": "2026-12-02"
  }
 }
