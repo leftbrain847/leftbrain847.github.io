@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.744112253189087,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
-  "page": "e92e422079872b949cde086761b1d421d61e8ff19d985239de542fa11f1ece93",
-  "recorded_on": "2026-12-02"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -545,9 +531,23 @@
   "page": "38b2cd7c33df226d00263fb321ce63bbfe7b1df96ecfa40f47a318bc8dba0ea8",
   "recorded_on": "2026-12-02"
  },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.8864023685455322,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
+  "page": "71d9ba80f6978e15c89b61eefe70609ee600e404cd76b8e78ad76309b30004f7",
+  "recorded_on": "2026-12-03"
+ },
  "flow_er": {
   "file": "vid/flow_er.webm",
-  "start": 4.928804397583008,
+  "start": 3.5605406761169434,
   "dur": 6.0,
   "crop": [
    0,
@@ -556,7 +556,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "384161919f7061858061a01675d097c90f95f7e146d033f1edd365d45cc58d16",
+  "page": "1b52fba920ec1e956a0bff82614a69c026e479a8b77165e84f4878032b9cd7cd",
   "recorded_on": "2026-12-03"
  }
 }
