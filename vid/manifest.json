@@ -181,9 +181,9 @@
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
  },
- "recipe_book": {
-  "file": "vid/recipe_book.webm",
-  "start": 1.6634278297424316,
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 2.0585367679595947,
   "dur": 6.0,
   "crop": [
    0,
@@ -192,8 +192,8 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "7dcf85e6c1a2f6ea4d2fd301797d150f2b9d8c6d5fbe828c34254b28618db25c",
-  "recorded_on": "2026-11-25"
+  "page": "43e66c99b7703b29bd22682f45fb8e87c57e05ba73646631c52678fc933808d7",
+  "recorded_on": "2026-12-03"
  },
  "exam_scan": {
   "file": "vid/exam_scan.webm",
@@ -531,20 +531,6 @@
   "page": "38b2cd7c33df226d00263fb321ce63bbfe7b1df96ecfa40f47a318bc8dba0ea8",
   "recorded_on": "2026-12-02"
  },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 2.0585367679595947,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "43e66c99b7703b29bd22682f45fb8e87c57e05ba73646631c52678fc933808d7",
-  "recorded_on": "2026-12-03"
- },
  "neighborhood": {
   "file": "vid/neighborhood.webm",
   "start": 2.0650718212127686,
@@ -558,5 +544,19 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "872d080609add42793e02a547f235d2206ad2f868f49a3806facf4e0bf82422d",
   "recorded_on": "2026-12-03"
+ },
+ "recipe_book": {
+  "file": "vid/recipe_book.webm",
+  "start": 1.5902736186981201,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "76cc03ab8fa24e443715a733fa5e6a58b92a6105a82181c95df44afdbb68f81b",
+  "recorded_on": "2026-12-04"
  }
 }
