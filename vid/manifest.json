@@ -251,6 +251,20 @@
   "page": "f56b17cf9895f69be0efd5c68d7355ebef54f615ca1e1713fc47f5fe3e90da90",
   "recorded_on": "2026-11-09"
  },
+ "interference_lab": {
+  "file": "vid/interference_lab.webm",
+  "start": 1.9631891250610352,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "7270bfcc574416446d8954b7d1fa008125b4d1c16412151e94e08eed4b3dfada",
+  "recorded_on": "2026-12-04"
+ },
  "4th_down": {
   "file": "vid/4th_down.webm",
   "start": 1.5637402534484863,
@@ -292,20 +306,6 @@
   "script": "3692ed8947d21a1714cfd9e3bf5697929d374597b369cb91a350547bb2b41055",
   "page": "16f2b39980ae04416301f6869655660943a81d9a38511bf8dcb8fa3d325689b3",
   "recorded_on": "2026-11-09"
- },
- "project_index": {
-  "file": "vid/project_index.webm",
-  "start": 1.0490751266479492,
-  "dur": 7.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b2b9a50853915c2ca2d146091114b2bdc16b37c9ff6db0d430cfeeea6d5aff15",
-  "page": "fb68aa3b0cd2c2200e804c6829689e302c9dedb717ff518e1aca6ec3b399455d",
-  "recorded_on": "2026-12-03"
  },
  "ludo": {
   "file": "vid/ludo.webm",
@@ -390,6 +390,34 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.7128314971923828,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "6dd66cd675d104607392b2b852904f507960993eef7249dd133541b98f201f29",
+  "recorded_on": "2026-12-04"
+ },
+ "cap_table": {
+  "file": "vid/cap_table.webm",
+  "start": 1.498847484588623,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "12fd9789448e2e4dfd318145392476836c7659fd7c0c411ded6f3623c7d5e6e7",
+  "recorded_on": "2026-12-04"
  },
  "garden_party": {
   "file": "vid/garden_party.webm",
@@ -517,6 +545,20 @@
   "page": "1e823310e237da15594b9ddc8d7772d814899b6b471597b515d3d3b9d2193b50",
   "recorded_on": "2026-11-28"
  },
+ "flow_er": {
+  "file": "vid/flow_er.webm",
+  "start": 5.146548748016357,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "384161919f7061858061a01675d097c90f95f7e146d033f1edd365d45cc58d16",
+  "recorded_on": "2026-12-04"
+ },
  "build_selector": {
   "file": "vid/build_selector.webm",
   "start": 1.643148422241211,
@@ -559,60 +601,18 @@
   "page": "872d080609add42793e02a547f235d2206ad2f868f49a3806facf4e0bf82422d",
   "recorded_on": "2026-12-03"
  },
- "interference_lab": {
-  "file": "vid/interference_lab.webm",
-  "start": 1.9631891250610352,
-  "dur": 6.0,
+ "project_index": {
+  "file": "vid/project_index.webm",
+  "start": 1.0375027656555176,
+  "dur": 7.0,
   "crop": [
    0,
    60.0,
    390,
    520.0
   ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "7270bfcc574416446d8954b7d1fa008125b4d1c16412151e94e08eed4b3dfada",
-  "recorded_on": "2026-12-04"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.7128314971923828,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "6dd66cd675d104607392b2b852904f507960993eef7249dd133541b98f201f29",
-  "recorded_on": "2026-12-04"
- },
- "cap_table": {
-  "file": "vid/cap_table.webm",
-  "start": 1.498847484588623,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "12fd9789448e2e4dfd318145392476836c7659fd7c0c411ded6f3623c7d5e6e7",
-  "recorded_on": "2026-12-04"
- },
- "flow_er": {
-  "file": "vid/flow_er.webm",
-  "start": 5.146548748016357,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "384161919f7061858061a01675d097c90f95f7e146d033f1edd365d45cc58d16",
+  "script": "b2b9a50853915c2ca2d146091114b2bdc16b37c9ff6db0d430cfeeea6d5aff15",
+  "page": "95ee74039b5d72a2042fbd78799adb5a79e27bafc16f9ad29b3e884009c9d1f9",
   "recorded_on": "2026-12-04"
  }
 }
