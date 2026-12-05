@@ -111,6 +111,20 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.7329607009887695,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
+  "page": "bd08771d32780e55ceb1008b379cf3a6f7e7aa1950b07b563558d7b133e63c0a",
+  "recorded_on": "2026-12-05"
+ },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -391,6 +405,20 @@
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
  },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.5792784690856934,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "f1c43b40ff355de2ad5ce04f80723cde4d56657cf963b29164527ecfc537c429",
+  "recorded_on": "2026-12-05"
+ },
  "cap_table": {
   "file": "vid/cap_table.webm",
   "start": 1.498847484588623,
@@ -586,34 +614,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "872d080609add42793e02a547f235d2206ad2f868f49a3806facf4e0bf82422d",
   "recorded_on": "2026-12-03"
- },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.7329607009887695,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
-  "page": "bd08771d32780e55ceb1008b379cf3a6f7e7aa1950b07b563558d7b133e63c0a",
-  "recorded_on": "2026-12-05"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.5792784690856934,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "f1c43b40ff355de2ad5ce04f80723cde4d56657cf963b29164527ecfc537c429",
-  "recorded_on": "2026-12-05"
  },
  "world_news": {
   "file": "vid/world_news.webm",
