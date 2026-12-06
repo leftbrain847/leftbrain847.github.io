@@ -617,7 +617,7 @@
  },
  "world_news": {
   "file": "vid/world_news.webm",
-  "start": 1.5319242477416992,
+  "start": 1.5711183547973633,
   "dur": 6.0,
   "crop": [
    0,
@@ -626,7 +626,21 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "907c126724a0e9f3238fac7b74a4b0c5b066c7a50b77c60d0bbb145aba887c96",
-  "recorded_on": "2026-12-05"
+  "page": "260852c0516c85a92e1eafc8bbf2363ff2c59836185a5c16c5f4bd4c5932c115",
+  "recorded_on": "2026-12-06"
+ },
+ "illusion_finder": {
+  "file": "vid/illusion_finder.webm",
+  "start": 1.514061689376831,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "a86deabb7d5e034f4d34dfe28efe0026b782521a77dcc3f4be6a8d49ffbe453a",
+  "recorded_on": "2026-12-06"
  }
 }
