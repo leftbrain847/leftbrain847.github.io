@@ -642,5 +642,19 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "a86deabb7d5e034f4d34dfe28efe0026b782521a77dcc3f4be6a8d49ffbe453a",
   "recorded_on": "2026-12-06"
+ },
+ "onboard": {
+  "file": "vid/onboard.webm",
+  "start": 1.6658694744110107,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "369308d1216e24ccb257ba7ef6d343e4f72444da2f34ae5bc39efef04bbeb307",
+  "recorded_on": "2026-12-07"
  }
 }
