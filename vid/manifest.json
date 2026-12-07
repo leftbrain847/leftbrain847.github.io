@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.6947917938232422,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
-  "page": "1fa852df99794e906db3d0298e5032d59d9338305d07bf7cd729d463f8570cf1",
-  "recorded_on": "2026-12-06"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -405,20 +391,6 @@
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
  },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.5960774421691895,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "7f7748789710a176028cf35527d8f96cf7c90dc6184fcb7d584166734993502d",
-  "recorded_on": "2026-12-06"
- },
  "cap_table": {
   "file": "vid/cap_table.webm",
   "start": 1.498847484588623,
@@ -655,6 +627,34 @@
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "369308d1216e24ccb257ba7ef6d343e4f72444da2f34ae5bc39efef04bbeb307",
+  "recorded_on": "2026-12-07"
+ },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.7981505393981934,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
+  "page": "ebfdc92ff5d3294be38e1200b6229696a270a16940a70184f0b9237f21ee4295",
+  "recorded_on": "2026-12-07"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.6289288997650146,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "f12e9918368de390df88ed7cdcc5339c929e7a923cd3f93c23a97b86832376d0",
   "recorded_on": "2026-12-07"
  }
 }
