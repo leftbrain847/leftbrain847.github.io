@@ -307,6 +307,20 @@
   "page": "16f2b39980ae04416301f6869655660943a81d9a38511bf8dcb8fa3d325689b3",
   "recorded_on": "2026-11-09"
  },
+ "project_index": {
+  "file": "vid/project_index.webm",
+  "start": 0.9694077968597412,
+  "dur": 7.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b2b9a50853915c2ca2d146091114b2bdc16b37c9ff6db0d430cfeeea6d5aff15",
+  "page": "f2173cdc2743258222737f3e6d965bfa090c63d7f35a647e66e85958e9f35c93",
+  "recorded_on": "2026-12-06"
+ },
  "ludo": {
   "file": "vid/ludo.webm",
   "start": 1.9640862941741943,
@@ -627,20 +641,6 @@
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "a86deabb7d5e034f4d34dfe28efe0026b782521a77dcc3f4be6a8d49ffbe453a",
-  "recorded_on": "2026-12-06"
- },
- "project_index": {
-  "file": "vid/project_index.webm",
-  "start": 0.9694077968597412,
-  "dur": 7.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b2b9a50853915c2ca2d146091114b2bdc16b37c9ff6db0d430cfeeea6d5aff15",
-  "page": "f2173cdc2743258222737f3e6d965bfa090c63d7f35a647e66e85958e9f35c93",
   "recorded_on": "2026-12-06"
  }
 }
