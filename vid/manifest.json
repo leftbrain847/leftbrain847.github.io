@@ -1,18 +1,4 @@
 {
- "statl": {
-  "file": "vid/statl.webm",
-  "start": 1.0342602729797363,
-  "dur": 8.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "bcc0759385dfc0602becfb3c0b2dc0dfe64d403d68a8addac72e6f917f4b65e2",
-  "page": "e6d61d96b346c008e303338a3c8d628fdea063e562794e125a806c9c5f1cf3e7",
-  "recorded_on": "2026-11-11"
- },
  "linear_algebra": {
   "file": "vid/linear_algebra.webm",
   "start": 2.3942878246307373,
@@ -111,20 +97,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.7981505393981934,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
-  "page": "ebfdc92ff5d3294be38e1200b6229696a270a16940a70184f0b9237f21ee4295",
-  "recorded_on": "2026-12-07"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -180,20 +152,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
- },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 1.9628849029541016,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "42a26f3a5eac78edb7f4462c3cb1fabe6df4a385b312d0eb47bbbcb2a0adf8f4",
-  "recorded_on": "2026-12-05"
  },
  "recipe_book": {
   "file": "vid/recipe_book.webm",
@@ -404,20 +362,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.6289288997650146,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "f12e9918368de390df88ed7cdcc5339c929e7a923cd3f93c23a97b86832376d0",
-  "recorded_on": "2026-12-07"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -657,9 +601,37 @@
   "page": "369308d1216e24ccb257ba7ef6d343e4f72444da2f34ae5bc39efef04bbeb307",
   "recorded_on": "2026-12-07"
  },
- "polymarket_tracker": {
-  "file": "vid/polymarket_tracker.webm",
-  "start": 1.700108528137207,
+ "statl": {
+  "file": "vid/statl.webm",
+  "start": 1.1250414848327637,
+  "dur": 8.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "bcc0759385dfc0602becfb3c0b2dc0dfe64d403d68a8addac72e6f917f4b65e2",
+  "page": "0938dff7da6afb2f91e21d931db898884eb1a73d9bb142e4648650d658508ad6",
+  "recorded_on": "2026-12-08"
+ },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.743561029434204,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "fd54754d604112fb8e17e8f0e74d1f61b50dae74183a234434e318f697614488",
+  "page": "accbb01201a9609857d76eb4857b24c74979f7fefb7431543ab3383d114d3a98",
+  "recorded_on": "2026-12-08"
+ },
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 1.9954729080200195,
   "dur": 6.0,
   "crop": [
    0,
@@ -668,7 +640,35 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "f73d4710ecf1f46b931552a87cc267233387662e8cb2ba2245250fc6b36beb9e",
+  "page": "10055f9fe6b3f4392296098ed2042f4ad0880fd8e5bfc67aa61090effb6cbb23",
+  "recorded_on": "2026-12-08"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.4698116779327393,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "c398609618a1e3f6004fcb243eb50ae7fdfcb9ed82ffa22fb7ad76965c9389d2",
+  "recorded_on": "2026-12-08"
+ },
+ "polymarket_tracker": {
+  "file": "vid/polymarket_tracker.webm",
+  "start": 1.600762128829956,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "4bf29ce5d7911e540c2fe6be8ebea300bdc9a9979adfb517b0275e56f809ad67",
   "recorded_on": "2026-12-08"
  }
 }
