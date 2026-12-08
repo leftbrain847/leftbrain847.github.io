@@ -656,5 +656,19 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "369308d1216e24ccb257ba7ef6d343e4f72444da2f34ae5bc39efef04bbeb307",
   "recorded_on": "2026-12-07"
+ },
+ "polymarket_tracker": {
+  "file": "vid/polymarket_tracker.webm",
+  "start": 1.700108528137207,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "f73d4710ecf1f46b931552a87cc267233387662e8cb2ba2245250fc6b36beb9e",
+  "recorded_on": "2026-12-08"
  }
 }
