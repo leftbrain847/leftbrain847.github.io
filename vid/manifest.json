@@ -673,7 +673,7 @@
  },
  "getaway": {
   "file": "vid/getaway.webm",
-  "start": 2.321108102798462,
+  "start": 2.0260043144226074,
   "dur": 6.0,
   "crop": [
    0,
@@ -682,7 +682,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "21b737b30f9fec0490f1fee593093ba6eb21e59dbdfbca6c5c00ba13476ab236",
+  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
   "recorded_on": "2026-12-09"
  }
 }
