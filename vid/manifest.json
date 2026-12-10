@@ -167,6 +167,20 @@
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
  },
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 2.1464672088623047,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "d3b913a4e9d50c6b958d311ede1ece3986a990879a28f0a795066ca74ff3bc5c",
+  "recorded_on": "2026-12-10"
+ },
  "recipe_book": {
   "file": "vid/recipe_book.webm",
   "start": 1.5902736186981201,
@@ -376,20 +390,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.4647817611694336,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "ccf4096f9210e26eee2faf58b5e41068bc8ecf35fd4f8b429df8017a060414f9",
-  "recorded_on": "2026-12-10"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -643,9 +643,9 @@
   "page": "4bf29ce5d7911e540c2fe6be8ebea300bdc9a9979adfb517b0275e56f809ad67",
   "recorded_on": "2026-12-08"
  },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 2.1464672088623047,
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.5369677543640137,
   "dur": 6.0,
   "crop": [
    0,
@@ -654,7 +654,21 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "d3b913a4e9d50c6b958d311ede1ece3986a990879a28f0a795066ca74ff3bc5c",
+  "page": "50a85ccaa837c0e1eed674bd65353615b7d4f15001269a146a5d3531c7ca6ff2",
+  "recorded_on": "2026-12-10"
+ },
+ "getaway": {
+  "file": "vid/getaway.webm",
+  "start": 1.8793561458587646,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
   "recorded_on": "2026-12-10"
  }
 }
