@@ -447,20 +447,6 @@
   "page": "af120339fb8c15f6ca50b4cd573ec02ab3097bd06917df3bc640a23ab118c2cd",
   "recorded_on": "2026-11-15"
  },
- "simon_says_piano": {
-  "file": "vid/simon_says_piano.webm",
-  "start": 1.5505249500274658,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "077c521567437b2b2fad701e1bce6283e194c0a0e27fc1da8a1f5c8c57fd3c72",
-  "page": "07fe31b4f2b4e2d38c163c1aa3c015eb64ffbfc928f13aeafc95fd4144626101",
-  "recorded_on": "2026-11-17"
- },
  "crunchy": {
   "file": "vid/crunchy.webm",
   "start": 1.5186197757720947,
@@ -711,6 +697,20 @@
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "2ff7cea0c08452c08eeb465df37013f6841b22e87415b32173583facdaa759fc",
+  "recorded_on": "2026-12-13"
+ },
+ "simon_says_piano": {
+  "file": "vid/simon_says_piano.webm",
+  "start": 1.5899629592895508,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "077c521567437b2b2fad701e1bce6283e194c0a0e27fc1da8a1f5c8c57fd3c72",
+  "page": "07fe31b4f2b4e2d38c163c1aa3c015eb64ffbfc928f13aeafc95fd4144626101",
   "recorded_on": "2026-12-13"
  }
 }
