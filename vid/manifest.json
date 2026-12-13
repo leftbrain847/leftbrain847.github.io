@@ -701,7 +701,7 @@
  },
  "hockey": {
   "file": "vid/hockey.webm",
-  "start": 2.4657976627349854,
+  "start": 2.348071813583374,
   "dur": 6.0,
   "crop": [
    0,
@@ -710,7 +710,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "4bac67f53110ed1e8ebb157b58e86ff4a674e26dc5523fe2526344161aa34dfa",
+  "page": "2ff7cea0c08452c08eeb465df37013f6841b22e87415b32173583facdaa759fc",
   "recorded_on": "2026-12-13"
  }
 }
