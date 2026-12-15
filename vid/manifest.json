@@ -111,6 +111,20 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.8189444541931152,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "14d12e51a68bf01055c65cdc68403af39921322ba22ecb635d091d6a3b54bf51",
+  "recorded_on": "2026-12-15"
+ },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -390,6 +404,20 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.5600078105926514,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "b9f8f57d27e8defabe7e20f7706c9b43d734815a013300101c8038c3d1f61da0",
+  "recorded_on": "2026-12-15"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -713,23 +741,9 @@
   "page": "fdb0b4a073902cad69b348fcfc0f2c3c6c20c47311d8b67367138a19ce092935",
   "recorded_on": "2026-12-14"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.8189444541931152,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "14d12e51a68bf01055c65cdc68403af39921322ba22ecb635d091d6a3b54bf51",
-  "recorded_on": "2026-12-15"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.5600078105926514,
+ "getaway": {
+  "file": "vid/getaway.webm",
+  "start": 1.870068073272705,
   "dur": 6.0,
   "crop": [
    0,
@@ -738,7 +752,21 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "b9f8f57d27e8defabe7e20f7706c9b43d734815a013300101c8038c3d1f61da0",
+  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
+  "recorded_on": "2026-12-15"
+ },
+ "invasion": {
+  "file": "vid/invasion.webm",
+  "start": 1.5591399669647217,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "53cc6b9edd0f72bd04cad5f6a9c5372131248e5a6a48c855073d17d870c2baf8",
   "recorded_on": "2026-12-15"
  }
 }
