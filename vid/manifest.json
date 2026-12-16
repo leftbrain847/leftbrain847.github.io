@@ -111,6 +111,20 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.569136619567871,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "de8852180505954f84069e5de07df9f1be942873c560a03569d99f0d9066f306",
+  "recorded_on": "2026-12-16"
+ },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -166,6 +180,20 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
+ },
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 1.8176140785217285,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "5fdd0cdf420de00ccc3c0bba24a9e6bb7d730cf20c4de4c6aafcd5a7da3753f3",
+  "recorded_on": "2026-12-16"
  },
  "recipe_book": {
   "file": "vid/recipe_book.webm",
@@ -376,6 +404,20 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.451765537261963,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "28bf23df8546ea9c155dc15ebe354b6b78991d00bf4c81cda7667f10e8c93052",
+  "recorded_on": "2026-12-16"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -727,51 +769,9 @@
   "page": "53cc6b9edd0f72bd04cad5f6a9c5372131248e5a6a48c855073d17d870c2baf8",
   "recorded_on": "2026-12-15"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.569136619567871,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "de8852180505954f84069e5de07df9f1be942873c560a03569d99f0d9066f306",
-  "recorded_on": "2026-12-16"
- },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 1.8176140785217285,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "5fdd0cdf420de00ccc3c0bba24a9e6bb7d730cf20c4de4c6aafcd5a7da3753f3",
-  "recorded_on": "2026-12-16"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.451765537261963,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "28bf23df8546ea9c155dc15ebe354b6b78991d00bf4c81cda7667f10e8c93052",
-  "recorded_on": "2026-12-16"
- },
  "golf_game": {
   "file": "vid/golf_game.webm",
-  "start": 2.2082998752593994,
+  "start": 2.0776872634887695,
   "dur": 6.0,
   "crop": [
    0,
@@ -780,7 +780,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "94e0e93f5eea35419fd39f9cad5474dee843d8ea3d3a5e3e4f49a0046bd6c534",
+  "page": "9a1840071c40c2479a8d92a6c3012317a51dc071c6f92226a7aeb94f2e493773",
   "recorded_on": "2026-12-16"
  }
 }
