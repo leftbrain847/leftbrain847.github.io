@@ -771,7 +771,7 @@
  },
  "tomb_run": {
   "file": "vid/tomb_run.webm",
-  "start": 1.9238221645355225,
+  "start": 2.112971544265747,
   "dur": 6.0,
   "crop": [
    0,
@@ -780,7 +780,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "6c2430d0f6999b74413424fe0f71e235341482a4d31bb0c9daa6b7553bb89bd3",
-  "recorded_on": "2026-12-16"
+  "page": "9024d09f58cde251f3d9f9da406cd44881b5351bdf37360c80fd6e7be70ad309",
+  "recorded_on": "2026-12-17"
  }
 }
