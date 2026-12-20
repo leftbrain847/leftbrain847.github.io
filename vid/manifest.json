@@ -755,6 +755,20 @@
   "page": "5722041af29e3d0ee89dfc616111a9dfeda02fc47d5594601d070a003d7d3359",
   "recorded_on": "2026-12-16"
  },
+ "tomb_run": {
+  "file": "vid/tomb_run.webm",
+  "start": 5.969399452209473,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "e42450b01a6d14da2911f6d31834e78abf950ce670ffab53045e4e4c266e6d35",
+  "recorded_on": "2026-12-20"
+ },
  "get_by": {
   "file": "vid/get_by.webm",
   "start": 1.9097576141357422,
@@ -783,9 +797,9 @@
   "page": "6a31ad74b3094d99260652f253aebb6b82bd32c998df6ed2021d970052463a85",
   "recorded_on": "2026-12-19"
  },
- "tomb_run": {
-  "file": "vid/tomb_run.webm",
-  "start": 5.969399452209473,
+ "getaway": {
+  "file": "vid/getaway.webm",
+  "start": 1.8556008338928223,
   "dur": 6.0,
   "crop": [
    0,
@@ -794,7 +808,21 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "e42450b01a6d14da2911f6d31834e78abf950ce670ffab53045e4e4c266e6d35",
+  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
+  "recorded_on": "2026-12-20"
+ },
+ "cube_game": {
+  "file": "vid/cube_game.webm",
+  "start": 4.2027904987335205,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "5bc8a31872059a5193664aec702e8a4f4acfb17cd088ceb58756f3c79334328d",
   "recorded_on": "2026-12-20"
  }
 }
