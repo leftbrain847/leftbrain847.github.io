@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.966552972793579,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "e6bd66b1d918a376c7805d08486c2c17c38a8eed9c772dbe466638f5b1969c05",
-  "recorded_on": "2026-12-20"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -404,20 +390,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.6044559478759766,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "666c456a07fc45a47367e01a5c5d3fcfafab279108cbca23360816f6847e5911",
-  "recorded_on": "2026-12-20"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -811,9 +783,23 @@
   "page": "5bc8a31872059a5193664aec702e8a4f4acfb17cd088ceb58756f3c79334328d",
   "recorded_on": "2026-12-20"
  },
- "getaway": {
-  "file": "vid/getaway.webm",
-  "start": 1.929095983505249,
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 2.125938892364502,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "5a9c445615286a1b7c6cde54370914d53f05b6070fab0c68b066d58379a61f52",
+  "recorded_on": "2026-12-21"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.6090385913848877,
   "dur": 6.0,
   "crop": [
    0,
@@ -822,12 +808,12 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
+  "page": "e7a622d118b7ee2ba75b0450629eea7eac429ada86ac00d844a6a8f361a4bc3f",
   "recorded_on": "2026-12-21"
  },
  "undercover": {
   "file": "vid/undercover.webm",
-  "start": 7.796444892883301,
+  "start": 3.8936069011688232,
   "dur": 6.0,
   "crop": [
    0,
@@ -836,7 +822,7 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "a6de53ec4bea75286fc566ab596bc06b870b0a31cb609418bd65e2b72a60776f",
+  "page": "8b227b2ac979c86b7a496c37958bbd6081f53aaace450b1ff2b0888d2d490540",
   "recorded_on": "2026-12-21"
  }
 }
