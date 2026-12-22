@@ -825,20 +825,6 @@
   "page": "5bc8a31872059a5193664aec702e8a4f4acfb17cd088ceb58756f3c79334328d",
   "recorded_on": "2026-12-20"
  },
- "getaway": {
-  "file": "vid/getaway.webm",
-  "start": 1.9350922107696533,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
-  "recorded_on": "2026-12-21"
- },
  "undercover": {
   "file": "vid/undercover.webm",
   "start": 6.509592771530151,
@@ -852,5 +838,19 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "f42422a6bff60bd41f88257ce90c3f63ff4b514ce32ce7ebcf775fc0e39591af",
   "recorded_on": "2026-12-21"
+ },
+ "emberwell": {
+  "file": "vid/emberwell.webm",
+  "start": 1.9234411716461182,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "7645bfd76e381ea7439116ca91d339c168dc1f77e71336ab799653986a103f9c",
+  "recorded_on": "2026-12-22"
  }
 }
