@@ -601,6 +601,20 @@
   "page": "38b2cd7c33df226d00263fb321ce63bbfe7b1df96ecfa40f47a318bc8dba0ea8",
   "recorded_on": "2026-12-02"
  },
+ "football_game": {
+  "file": "vid/football_game.webm",
+  "start": 11.393503427505493,
+  "dur": 7.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "e507fdc11f1dc477e7d99469e560129d0d4a4408fe833cfc6ca9c3de88ba88e2",
+  "page": "6c59980f26d612ba99a0eb680a01ee0c4885608226712ed1b4c49b9adf62c628",
+  "recorded_on": "2026-12-23"
+ },
  "neighborhood": {
   "file": "vid/neighborhood.webm",
   "start": 2.0650718212127686,
@@ -853,18 +867,18 @@
   "page": "7645bfd76e381ea7439116ca91d339c168dc1f77e71336ab799653986a103f9c",
   "recorded_on": "2026-12-22"
  },
- "football_game": {
-  "file": "vid/football_game.webm",
-  "start": 11.393503427505493,
-  "dur": 7.0,
+ "build_pulse": {
+  "file": "vid/build_pulse.webm",
+  "start": 1.5665123462677002,
+  "dur": 6.0,
   "crop": [
    0,
    60.0,
    390,
    520.0
   ],
-  "script": "e507fdc11f1dc477e7d99469e560129d0d4a4408fe833cfc6ca9c3de88ba88e2",
-  "page": "6c59980f26d612ba99a0eb680a01ee0c4885608226712ed1b4c49b9adf62c628",
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "71f0eda39bdc106396b2cedf7256f9113b3e45b1d28c89d25478c3475fbe455c",
   "recorded_on": "2026-12-23"
  }
 }
