@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.6510529518127441,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "1e94298fda6d243953188a48c04e9fffa8e0e10d09381e3c9f36382a96c982ce",
-  "recorded_on": "2026-12-22"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -404,20 +390,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.4558212757110596,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "2a947e66942fec6fdb7a7b8f429400c047fcec178663f328a40888de2acbc346",
-  "recorded_on": "2026-12-22"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -879,6 +851,34 @@
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "71f0eda39bdc106396b2cedf7256f9113b3e45b1d28c89d25478c3475fbe455c",
+  "recorded_on": "2026-12-23"
+ },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.6218607425689697,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "d0e3d89a5f8448a86aeef51276150d9da9b02b1402e779eb67063cd9cbcac8c2",
+  "recorded_on": "2026-12-23"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.5630288124084473,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "f691e2ff9170c2464a8376af5a9165902310bd7010cc513c12e04c985636db9e",
   "recorded_on": "2026-12-23"
  }
 }
