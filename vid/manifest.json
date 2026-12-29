@@ -111,6 +111,20 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.6260578632354736,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "a59b26a3f9a9294527cf2ed7f987435621bef70b7a180c402dc2f3112c7248c3",
+  "recorded_on": "2026-12-29"
+ },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -404,6 +418,20 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.5443716049194336,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "c379f800d5f1da1bd537f0782cf60f288df9afc8209974ef3dba185c470b3728",
+  "recorded_on": "2026-12-29"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -921,34 +949,6 @@
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "b8ca48719fe0dd73746fe4f5960cb536b2b1c2ad00e88480c1a3506f41ed2761",
-  "recorded_on": "2026-12-29"
- },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.6260578632354736,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "a59b26a3f9a9294527cf2ed7f987435621bef70b7a180c402dc2f3112c7248c3",
-  "recorded_on": "2026-12-29"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.5443716049194336,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "c379f800d5f1da1bd537f0782cf60f288df9afc8209974ef3dba185c470b3728",
   "recorded_on": "2026-12-29"
  }
 }
