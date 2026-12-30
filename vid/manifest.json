@@ -181,20 +181,6 @@
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
  },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 1.8638098239898682,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "6cb3b23aff4f831cf9a76e4e75ff0984784aed7bcce36bf45ff35c0ec9004bf2",
-  "recorded_on": "2026-12-29"
- },
  "recipe_book": {
   "file": "vid/recipe_book.webm",
   "start": 1.5902736186981201,
@@ -881,6 +867,20 @@
   "page": "26690362f6209f34ef51f347179e379b294acccad723f4e3dfb435b3d854f127",
   "recorded_on": "2026-12-24"
  },
+ "nba_weekly_fantasy": {
+  "file": "vid/nba_weekly_fantasy.webm",
+  "start": 1.3545527458190918,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "e230899bc0deac69cfed87b974f84a839a3780c1365808ab7f60e671b77ba584",
+  "page": "dfbc193ab8294da7b6b9bbd475bf5b09d856a10827174a28cc8f4dc037a55297",
+  "recorded_on": "2026-12-29"
+ },
  "constellation": {
   "file": "vid/constellation.webm",
   "start": 1.7548973560333252,
@@ -923,18 +923,46 @@
   "page": "b8ca48719fe0dd73746fe4f5960cb536b2b1c2ad00e88480c1a3506f41ed2761",
   "recorded_on": "2026-12-29"
  },
- "nba_weekly_fantasy": {
-  "file": "vid/nba_weekly_fantasy.webm",
-  "start": 1.3545527458190918,
-  "dur": 7.0,
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 1.935772180557251,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "0d16b385cb8339828084467b37d0f4c9e09559af5e51cd59af3e27e51a1a7e37",
+  "recorded_on": "2026-12-30"
+ },
+ "getaway": {
+  "file": "vid/getaway.webm",
+  "start": 1.9059216976165771,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
+  "recorded_on": "2026-12-30"
+ },
+ "guitar_tuner": {
+  "file": "vid/guitar_tuner.webm",
+  "start": 0.957526683807373,
+  "dur": 9,
   "crop": [
    0.0,
    60.0,
    390,
    520.0
   ],
-  "script": "e230899bc0deac69cfed87b974f84a839a3780c1365808ab7f60e671b77ba584",
-  "page": "dfbc193ab8294da7b6b9bbd475bf5b09d856a10827174a28cc8f4dc037a55297",
-  "recorded_on": "2026-12-29"
+  "script": "3f318a66f60aa4efe9007e96f09d8ce3b18d83be589583c23a2bec52e9631c52",
+  "page": "1b3bce69edf60688260175223ef8445e35dd6815c5db4d2a586bce7137963fd8",
+  "recorded_on": "2026-12-30"
  }
 }
