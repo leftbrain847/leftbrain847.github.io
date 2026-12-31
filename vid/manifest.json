@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.6247847080230713,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "511ca4825828cf95e86dfda401696457f5d1d8d088f6a3bbcae86f2caee7852f",
-  "recorded_on": "2026-12-30"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -307,6 +293,20 @@
   "page": "16f2b39980ae04416301f6869655660943a81d9a38511bf8dcb8fa3d325689b3",
   "recorded_on": "2026-11-09"
  },
+ "project_index": {
+  "file": "vid/project_index.webm",
+  "start": 1.0939950942993164,
+  "dur": 7.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b2b9a50853915c2ca2d146091114b2bdc16b37c9ff6db0d430cfeeea6d5aff15",
+  "page": "2860ba03ab30c8b0216f1b486d20c8b815382ccd62cdc40315668263e30e19f3",
+  "recorded_on": "2026-12-31"
+ },
  "ludo": {
   "file": "vid/ludo.webm",
   "start": 1.9640862941741943,
@@ -404,20 +404,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
- },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.5214149951934814,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "422dfaaebf01a78b27bfaa9b6dceed4c7e1d1d16cd74ddba3f4aa6d70cab05f0",
-  "recorded_on": "2026-12-30"
  },
  "cap_table": {
   "file": "vid/cap_table.webm",
@@ -937,9 +923,23 @@
   "page": "1b3bce69edf60688260175223ef8445e35dd6815c5db4d2a586bce7137963fd8",
   "recorded_on": "2026-12-30"
  },
- "knowledge_graph": {
-  "file": "vid/knowledge_graph.webm",
-  "start": 2.1680314540863037,
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.7117843627929688,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "15a3e253961eb7b4ad0445f771dae5b901f5e216439258731803a818f57c59b6",
+  "recorded_on": "2026-12-31"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.5244579315185547,
   "dur": 6.0,
   "crop": [
    0,
@@ -948,21 +948,35 @@
    520.0
   ],
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "d292b5c507b783c6c302ec7b7ca7dc8bead93569b47a883b4251e4773b81509b",
+  "page": "42c725d075729f051b09ea029d7873e2563d6aaf68b139222e862b035c0ac1ff",
   "recorded_on": "2026-12-31"
  },
- "project_index": {
-  "file": "vid/project_index.webm",
-  "start": 1.0939950942993164,
-  "dur": 7.0,
+ "getaway": {
+  "file": "vid/getaway.webm",
+  "start": 1.84433913230896,
+  "dur": 6.0,
   "crop": [
    0,
    60.0,
    390,
    520.0
   ],
-  "script": "b2b9a50853915c2ca2d146091114b2bdc16b37c9ff6db0d430cfeeea6d5aff15",
-  "page": "2860ba03ab30c8b0216f1b486d20c8b815382ccd62cdc40315668263e30e19f3",
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "5b3b7435954bd72b8f808a73ea24ca64b31edeb642523c2fe5dd796a792e264e",
+  "recorded_on": "2026-12-31"
+ },
+ "knowledge_graph": {
+  "file": "vid/knowledge_graph.webm",
+  "start": 2.0393409729003906,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "9b11b67c6ef2631fad3871b17cff9f778a91b32bd80e2576414e739d11b44783",
   "recorded_on": "2026-12-31"
  }
 }
