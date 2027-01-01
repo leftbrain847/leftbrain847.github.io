@@ -111,20 +111,6 @@
   "page": "994274e69afe2b65c27e6c2a48b963d88e929e47eb2b64dd4f8ce46b46574c20",
   "recorded_on": "2026-11-20"
  },
- "nfl_roster_grader": {
-  "file": "vid/nfl_roster_grader.webm",
-  "start": 1.7117843627929688,
-  "dur": 7.0,
-  "crop": [
-   0.0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
-  "page": "15a3e253961eb7b4ad0445f771dae5b901f5e216439258731803a818f57c59b6",
-  "recorded_on": "2026-12-31"
- },
  "redzone": {
   "file": "vid/redzone.webm",
   "start": 1.7171099185943604,
@@ -180,20 +166,6 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "31357a0b66b588ff52dd86e58046d767342a0b160b73624abfcf9ab7de76ecb4",
   "recorded_on": "2026-11-09"
- },
- "stock_screener": {
-  "file": "vid/stock_screener.webm",
-  "start": 1.8849685192108154,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "f098f48a6e65c7e5e8451256c9deb59ad2bd39f433fbec04bbfb443d767e4c68",
-  "recorded_on": "2026-12-31"
  },
  "recipe_book": {
   "file": "vid/recipe_book.webm",
@@ -419,20 +391,6 @@
   "page": "ee61b617076979c0f07dc4b8dd1950592f6ba68b238759f7d37257806247c7f4",
   "recorded_on": "2026-11-29"
  },
- "trending_five": {
-  "file": "vid/trending_five.webm",
-  "start": 1.5244579315185547,
-  "dur": 6.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
-  "page": "42c725d075729f051b09ea029d7873e2563d6aaf68b139222e862b035c0ac1ff",
-  "recorded_on": "2026-12-31"
- },
  "cap_table": {
   "file": "vid/cap_table.webm",
   "start": 1.498847484588623,
@@ -628,6 +586,20 @@
   "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
   "page": "38b2cd7c33df226d00263fb321ce63bbfe7b1df96ecfa40f47a318bc8dba0ea8",
   "recorded_on": "2026-12-02"
+ },
+ "football_game": {
+  "file": "vid/football_game.webm",
+  "start": 12.638964414596558,
+  "dur": 7.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "e507fdc11f1dc477e7d99469e560129d0d4a4408fe833cfc6ca9c3de88ba88e2",
+  "page": "2dbccd3b557f009ae673fc63f0feed4c34ea65df64e590dd8a0cb4371a716602",
+  "recorded_on": "2027-01-01"
  },
  "neighborhood": {
   "file": "vid/neighborhood.webm",
@@ -965,20 +937,6 @@
   "page": "9b11b67c6ef2631fad3871b17cff9f778a91b32bd80e2576414e739d11b44783",
   "recorded_on": "2026-12-31"
  },
- "football_game": {
-  "file": "vid/football_game.webm",
-  "start": 12.638964414596558,
-  "dur": 7.0,
-  "crop": [
-   0,
-   60.0,
-   390,
-   520.0
-  ],
-  "script": "e507fdc11f1dc477e7d99469e560129d0d4a4408fe833cfc6ca9c3de88ba88e2",
-  "page": "2dbccd3b557f009ae673fc63f0feed4c34ea65df64e590dd8a0cb4371a716602",
-  "recorded_on": "2027-01-01"
- },
  "clear_field": {
   "file": "vid/clear_field.webm",
   "start": 0.9874179363250732,
@@ -991,6 +949,48 @@
   ],
   "script": "3f318a66f60aa4efe9007e96f09d8ce3b18d83be589583c23a2bec52e9631c52",
   "page": "4c2136e2bde94252b98430bccc9cc2efe4bbc9ea7320ff19fd5d757b639c82ab",
+  "recorded_on": "2027-01-01"
+ },
+ "nfl_roster_grader": {
+  "file": "vid/nfl_roster_grader.webm",
+  "start": 1.7105982303619385,
+  "dur": 7.0,
+  "crop": [
+   0.0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "b4d1dea8e38e6a2b5df26a950a3334eed27bb792759652a53e908c8ccf42b76b",
+  "page": "3782e946d4b378cf59cb3b498930b05dd6f841cbff5bfb733a221b0a29692cce",
+  "recorded_on": "2027-01-01"
+ },
+ "stock_screener": {
+  "file": "vid/stock_screener.webm",
+  "start": 1.9568352699279785,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "336960deff7901c6d7c8aec0d32dc8791d75333c9375b263938bf318ed8f2e7b",
+  "recorded_on": "2027-01-01"
+ },
+ "trending_five": {
+  "file": "vid/trending_five.webm",
+  "start": 1.4532341957092285,
+  "dur": 6.0,
+  "crop": [
+   0,
+   60.0,
+   390,
+   520.0
+  ],
+  "script": "7b4d8fa129a81f20d6bdbb048198e6c8cfd8b43b592a12b319475bd6765c796a",
+  "page": "0b9686290b38632bc3a8ebdcc19969e6f2ad980f379cc4d8edab173be28f2122",
   "recorded_on": "2027-01-01"
  }
 }
